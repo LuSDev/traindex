@@ -1,0 +1,15 @@
+{
+  "name": "traindex-exercise-guide",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@12.3.4",
+  "scripts": {
+    "dev": "pnpm --filter @traindex/web dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm --filter @traindex/web lint"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}

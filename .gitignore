@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js
+apps/web/.next/
+apps/web/out/
+
+# Build outputs
+dist/
+*.tsbuildinfo
+
+# Env & OS
+.env
+.env*.local
+.DS_Store
+Thumbs.db
